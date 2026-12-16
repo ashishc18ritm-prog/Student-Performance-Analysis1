@@ -56,3 +56,26 @@ Only describe this as a completed project after you have run it and understand t
 ## Dataset note
 
 All names and marks are fictional and provided only for practice. The 40% threshold is a demonstration setting, not a statement about any real school's grading policy.
+## Project Visualizations
+
+### 1. Subject-wise Average Scores
+![Subject Averages](outputs/subject_averages.png)
+
+### 2. Student Percentage Distribution
+![Percentage Distribution](outputs/percentage_distribution.png)
+
+## Key Findings
+- Overall Class Average: 74.67%
+- Highest Student Average: 96.80%
+- Best Performing Subject: Computer (79.65%)
+- Total Students Analyzed: 20
+
+## Skills Demonstrated
+- Python
+- Pandas
+- Matplotlib
+- Data Cleaning
+- Exploratory Data Analysis (EDA)
+- Data Visualization
+
+**Note:** This project uses fictional student data for learning and demonstration purposes.
