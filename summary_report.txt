@@ -1,0 +1,17 @@
+STUDENT PERFORMANCE ANALYSIS — SUMMARY
+
+Dataset: 20 fictional student records
+Overall class average: 74.67%
+Highest average: Saanvi (96.80%)
+Students needing support (below 40%): 0
+
+Average score by subject:
+       subject  average_score
+          math          71.45
+       science          74.25
+       english          73.55
+      computer          79.65
+social_science          74.45
+
+Note: This is a beginner learning project using fictional sample data.
+The pass threshold is set to 40% for demonstration and can be changed.
