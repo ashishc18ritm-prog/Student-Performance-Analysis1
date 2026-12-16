@@ -1,0 +1,21 @@
+student_id,student_name,class,math,science,english,computer,social_science
+STU001,Aarav,Class 10,78,84,81,92,76
+STU002,Diya,Class 10,91,89,94,88,93
+STU003,Kabir,Class 10,56,62,59,70,61
+STU004,Anaya,Class 10,67,73,71,79,68
+STU005,Vivaan,Class 10,88,91,86,95,90
+STU006,Ishita,Class 10,43,51,48,55,46
+STU007,Reyansh,Class 10,72,69,75,81,74
+STU008,Sara,Class 10,95,96,92,98,94
+STU009,Arjun,Class 10,61,58,64,67,63
+STU010,Meera,Class 10,82,87,85,90,88
+STU011,Advik,Class 10,39,45,42,51,48
+STU012,Myra,Class 10,74,78,80,84,77
+STU013,Rohan,Class 10,69,65,72,75,70
+STU014,Aditi,Class 10,86,90,88,93,91
+STU015,Krish,Class 10,52,57,55,63,58
+STU016,Saanvi,Class 10,97,94,96,99,98
+STU017,Dev,Class 10,64,68,61,72,66
+STU018,Kiara,Class 10,79,83,82,87,85
+STU019,Atharv,Class 10,47,53,50,58,52
+STU020,Tara,Class 10,89,92,90,96,91
